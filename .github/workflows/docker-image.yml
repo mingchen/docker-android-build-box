@@ -211,7 +211,7 @@ jobs:
 
     - name: Update Docker Hub Description
       if: github.event_name != 'pull_request' && (github.ref == 'refs/heads/master')
-      uses: peter-evans/dockerhub-description@432a30c9e07499fd01da9f8a49f0faf9e0ca5b77
+      uses: peter-evans/dockerhub-description@19aa72802ae6730a0c3106ae5a7927a91d2177d4
       with:
         username: ${{ secrets.DOCKERHUB_USERNAME }}
         password: ${{ secrets.DOCKERHUB_TOKEN }}
